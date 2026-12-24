@@ -1,7 +1,7 @@
 {
   "name": "botsai",
-  "version": "1.3.1",
-  "description": "Build AI chatbots for businesses from their website: test them, give them a website on their own domain, connect WhatsApp or Telegram, and send leads to their CRM.",
+  "version": "1.4.0",
+  "description": "Build AI chatbots for businesses from their website: test them, put them on their site or Telegram, give them a website on their own domain, and send leads to their CRM.",
   "author": {
     "name": "BotsAI",
     "url": "https://botsai.app"
@@ -13,7 +13,6 @@
     "botsai",
     "chatbot",
     "lead generation",
-    "whatsapp",
     "telegram",
     "crm",
     "mcp"

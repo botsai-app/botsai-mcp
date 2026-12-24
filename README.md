@@ -76,6 +76,8 @@ Most tools build, test or read. These do more, and Claude should check with the 
 
 **Read from the web:** `create_bot`, `add_knowledge` and `replace_knowledge` read the public web pages the user gives. Private and internal network addresses are refused.
 
+**WhatsApp:** this plugin has no WhatsApp tools and can't connect to or send on WhatsApp. BotsAI offers WhatsApp separately on botsai.app. If an owner has connected it there, those conversations and leads can appear in `list_conversations`, `campaign_report` and lead webhooks. Telegram uses the official Telegram Bot API.
+
 ## Try it
 
 > "Build a chatbot for danasbakery.com that collects phone numbers for cake orders, and give me the code for WordPress."
