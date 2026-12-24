@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://botsai.app/mcp"
+      "url": "https://botsai.app/mcp/claude"
     }
   ]
 }
