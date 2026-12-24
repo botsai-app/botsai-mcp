@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "botsai": { "url": "https://botsai.app/mcp" }
+    "botsai": { "type": "http", "url": "https://botsai.app/mcp/claude" }
   }
 }
